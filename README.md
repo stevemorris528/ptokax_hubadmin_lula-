@@ -8,6 +8,8 @@ ptokax-hubadmin lula needed for hub admin and android-dc++
 - Only people allowed to add and remove accounts can edit.
 - Nobody can edit an account above their own profile, or give out a higher one.
 
+It also gives Hub Admin's **Hub settings**, **Redirects**, **Hublists**, **MOTD** and **Profiles** pages (only for the hub's top profile), and the up/down buttons on **Scripts** that change the order scripts run in (for anyone allowed to control scripts). Database passwords are never sent.
+
 Tested on PtokaX 0.5.3.0.
 
 ## Install or update
@@ -31,3 +33,13 @@ These are sent to the hub bot as private messages.
 | `!accprofile <nick> <profile>` | Change the profile |
 | `!accpass <nick> <password>` | Change the password |
 | `!accrename <nick> <new nick>` | Change the nick, keeping the password and profile |
+| `!hasettings` | List every hub setting (database passwords left out) |
+| `!haset <B\|N\|S> <name> [value]` | Change one setting (B: 1/0, N: whole number, S: text) |
+| `!hamotd` | Show the MOTD |
+| `!hasetmotd <text>` | Change the MOTD |
+| `!haprofiles` | List the profiles and their permissions |
+| `!haprofadd <name>` | Add a profile |
+| `!haprofdel <number>` | Delete a profile no account uses |
+| `!haprofperm <number> <permission> <1\|0>` | Turn a permission on or off |
+| `!haprofup <number>` / `!haprofdown <number>` | Move a profile up or down |
+| `!hascriptup <file>` / `!hascriptdown <file>` | Change the order scripts run in |
